@@ -14,3 +14,4 @@ public abstract class RentalPS {
     public abstract double hitungBiayaSewa();
     public abstract void tampilkanInfo();
 }
+
